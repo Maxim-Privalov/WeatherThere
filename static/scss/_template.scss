@@ -1,0 +1,25 @@
+$main-bg: #2243b6;
+$weather-container-cl: rgb(99, 140, 255);
+$weather-container: rgba(99, 140, 255, 0.5);
+$deep-dark-blue: #065997;
+
+::-webkit-scrollbar {
+	opacity: 0.7;
+}
+::-webkit-scrollbar-thumb {
+	background: $weather-container-cl;
+}
+body {
+	overflow-x: none;
+}
+p {
+	margin: 0px !important;
+}
+.header-indent {
+	padding-left: 15% !important;
+	padding-right: 15% !important;
+}
+.content-indent {
+	padding-left: 5% !important;
+	padding-right: 5% !important;
+}

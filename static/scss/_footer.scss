@@ -1,0 +1,23 @@
+.footer-wrapper {
+	background: $main-bg;
+	padding-top: 1em;
+	min-height: 100px;
+	color: white;
+}
+.footer-title {
+	width: 100%;
+	padding-right: 5%;
+	padding-left: 5%;
+	margin-top: 2rem;
+	padding-bottom: 0.625rem;
+	border-bottom: 0.5px solid black;
+	&__text {
+		font-family: 'Roboto Mono', monospace;
+	}
+}
+.copyright-block {
+	width: 100%;
+	padding: 0.325rem;
+	text-align: center;
+	font-size: calc(0.8em + .25vw);
+}

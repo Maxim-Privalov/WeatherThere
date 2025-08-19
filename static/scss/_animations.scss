@@ -1,0 +1,152 @@
+.animation-block {
+	width: 200px;
+	height: 200px;
+	background: rgba(255, 255, 255, 0.15);
+	display: none;
+}
+.core-of-sun {
+	margin: calc(50px + 25px);
+	width:50px;
+	height: 50px;
+	background: yellow;
+	border-radius: 50px;
+	position: absolute;
+}
+@-webkit-keyframes glow_rays {
+ 	0% {opacity: 0;} 
+ 	100% {opacity: 1;} 
+ }
+@-moz-keyframes glow_rays { 
+	0% {opacity: 0;} 
+ 	100% {opacity: 1;} 
+}
+@-o-keyframes glow_rays {  
+	0% {opacity: 0;} 
+ 	100% {opacity: 1;} 
+}
+@keyframes glow_rays { 
+ 	0% {opacity: 0;} 
+ 	100% {opacity: 1;} 
+}
+.rays {
+	width: 5px;
+	height: 45px;
+	background: yellow;
+	position: absolute;
+	opacity: 0;
+}
+
+#ray_1 {
+	animation-name: glow_rays;
+  	animation-duration: 0.2s;
+  	-webkit-animation-fill-mode:both;
+	animation-fill-mode:both;
+
+  	
+	margin-left: calc(95px + 2.5px);
+	margin-top: calc(10px + 2.5px);
+}
+#ray_2 {
+	animation-name: glow_rays;
+  	animation-duration: 0.2s;
+	-webkit-animation-fill-mode:both;
+	animation-fill-mode:both;
+
+	margin-left: calc(142.5px + 2.5px);
+	margin-top: calc(27.5px + 2.5px);
+
+	transform: rotate(45deg);
+	-webkit-transform: rotate(45deg);
+	-ms-transform: rotate(45deg);
+	-moz-transform: rotate(45deg);
+	-o-transform: rotate(45deg);
+}
+#ray_3 {
+	animation-name: glow_rays;
+  	animation-duration: 0.2s;
+	-webkit-animation-fill-mode:both;
+	animation-fill-mode:both;
+
+	margin-left: calc(160px + 2.5px);
+	margin-top: calc(75px + 2.5px);
+
+	transform: rotate(90deg);
+	-webkit-transform: rotate(90deg);
+	-ms-transform: rotate(90deg);
+	-moz-transform: rotate(90deg);
+	-o-transform: rotate(90deg);
+}
+#ray_4 {
+	animation-name: glow_rays;
+  	animation-duration: 0.2s;
+	animation-delay: 0.2s;
+	-webkit-animation-fill-mode:both;
+	animation-fill-mode:both;
+
+	margin-left: calc(140px + 2.5px);
+	margin-top: calc(120px + 2.5px);
+
+	transform: rotate(-45deg);
+	-webkit-transform: rotate(-45deg);
+	-ms-transform: rotate(-45deg);
+	-moz-transform: rotate(-45deg);
+	-o-transform: rotate(-45deg);
+}
+#ray_5 {
+	animation-name: glow_rays;
+  	animation-duration: 0.2s;
+	animation-delay: 0.2s;
+	-webkit-animation-fill-mode:both;
+	animation-fill-mode:both;
+
+	margin-left: calc(95px + 2.5px);
+	margin-top: calc(140px + 2.5px);
+}
+#ray_6 {
+	animation-name: glow_rays;
+  	animation-duration: 0.2s;
+	animation-delay: 0.2s;
+	-webkit-animation-fill-mode:both;
+	animation-fill-mode:both;
+
+	margin-left: calc(47px + 2.5px);
+	margin-top: calc(120px + 2.5px);
+
+	transform: rotate(-135deg);
+	-webkit-transform: rotate(-135deg);
+	-ms-transform: rotate(-135deg);
+	-moz-transform: rotate(-135deg);
+	-o-transform: rotate(-135deg);
+}
+#ray_7 {
+	animation-name: glow_rays;
+  	animation-duration: 0.2s;
+	animation-delay: 0.4s;
+	-webkit-animation-fill-mode:both;
+	animation-fill-mode:both;
+
+	margin-left: calc(30px + 2.5px);
+	margin-top: calc(75px + 2.5px);
+
+	transform: rotate(90deg);
+	-webkit-transform: rotate(90deg);
+	-ms-transform: rotate(90deg);
+	-moz-transform: rotate(90deg);
+	-o-transform: rotate(90deg);
+}
+#ray_8 {
+	animation-name: glow_rays;
+  	animation-duration: 0.2s;
+	animation-delay: 0.4s;
+	-webkit-animation-fill-mode:both;
+	animation-fill-mode:both;
+
+	margin-left: calc(47.5px + 2.5px);
+	margin-top: calc(27.5px + 2.5px);
+
+	transform: rotate(135deg);
+	-webkit-transform: rotate(135deg);
+	-ms-transform: rotate(135deg);
+	-moz-transform: rotate(135deg);
+	-o-transform: rotate(135deg);
+}

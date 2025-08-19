@@ -1,0 +1,30 @@
+{% load static %}
+<header class="header">
+	<div class="header-wrapper">
+		<section class="header-banner">
+			<section class="header-indent header-bar"></section>
+			<div class="header-title">
+				<div class="header-title__text">
+					<h1>WeatherThere</h1>
+				</div>
+				<div class="header-title__subtitle">
+					<span>
+						Просмотр актуальной погоды почти в каждом уголке земли
+					</span>
+				</div>
+			</div>
+			<section class="header-indent header-bar">
+				<h3 class="p-2 text-center">Выберите населённый пункт</h3>
+				<div class="select-region__container">
+					<input type="text" class="search-field" placeholder="Введите название города" id="search_field">
+					<button class="btn btn--search" id="search_button">Посмотреть погоду</button>
+				</div>
+				<span class="error-message"></span>
+			</section>
+			<div class="header-bar__transfer">
+				<div class="header-transfer__button" id="weather_transfer">
+				</div>
+			</div>
+		</section>
+	</div>
+</header>

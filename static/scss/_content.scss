@@ -1,0 +1,149 @@
+.window-image {
+	position: fixed;
+	z-index: -1;
+	min-width: 100%;
+	min-height: 100%;
+	background-image: url(\\static\\img\\weather_head.png) !important;
+	-moz-background-size: 100% 100%;
+    -webkit-background-size: 100% 100%;
+    -o-background-size: 100% 100%;
+    background-size: 100% 100%;
+}
+.app-container {
+	width: 100%;
+	display: flex;
+	justify-content: center;
+}
+.notice-block {
+	text-align: center;
+	width: 100%;
+}
+.notice {
+	color: white;
+	text-shadow: 2px 2px 5px black;
+	&__loading {
+		display: none;
+		@extend .notice
+	} 
+}
+.loading-block {
+	margin-top: 1.125rem;
+	width: 100%;
+	display: flex;
+	text-align: center;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+}
+#app {
+	display: flex;
+	flex-direction: column;
+	width: 100%;
+}
+.main-container {
+	padding-top: 2.775rem;
+	padding-bottom: 2.775rem;
+	margin-right: auto;
+	margin-left: auto;
+	width: 100%;
+	max-width: 1650px;
+	background: rgba(255, 255, 255, 0.25);
+}
+.weather-container {
+	display: none;
+	width: 100%;
+
+}
+.day-block {
+	margin-bottom: 2.5rem;
+}
+.weather-block {
+	min-width: 125px;
+	max-width: 175px;
+	display: flex;
+	background: $weather-container;
+	color: black;
+	margin: 0.055rem;
+	flex-direction: column;
+	&__info {
+		max-width: 225px;
+		background: white;
+		color: $deep-dark-blue !important;
+		@extend .weather-block
+	}
+}
+.weather-date {
+	font-size: 1.5em;
+	padding: 0.25em;
+	margin-right: auto;
+	margin-left: auto;
+	width: calc(260px + 15vw);
+	max-width: 400px;
+	border: 2.5px solid $main-bg;
+	background: rgba(255, 255, 255, 0.75);
+	text-align: center;
+	color: $main-bg;
+	margin-bottom: 2.125rem;
+}
+.block-container {
+	overflow: auto;
+	flex-wrap: nowrap;
+	width: 90%;
+	white-space: normal;
+	display: flex;
+	justify-content: center;
+}
+.weather-item {
+	min-height: 3.5em;
+	max-height: 3.5em;
+	border-bottom: 0.5px solid black;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	text-align: center;
+}
+.weather-item .element {
+	margin: 0.1rem;
+	font-weight: 500;
+	color: inherit;
+	&__hour {
+		background: white;
+		font-weight: 400;
+		color: black !important;
+		padding: 5px;
+		border: 0.2px solid black;
+		@extend .element
+	}
+}
+@media screen and (max-width: 1360px) {
+	
+	.block-container {
+		justify-content: left;
+	}
+}
+@media screen and (max-width: 1260px) {
+
+	.block-container:not(last-child) {
+		box-shadow: inset 1px 0px 5px black;
+	}
+}
+@media screen and (max-width: 610px) {
+
+	.window-image {
+		background-image: url(\\static\\img\\CommonClouds.jpg) !important;
+	}
+	.weather-date {
+		font-size: 1.15em;
+	}
+}
+
+@media screen and (max-width: 320px) {
+	.main-container {
+		min-width: 320px;
+		max-width: 320px;
+	}
+	.footer {
+		min-width: 320px;
+		max-width: 320px;
+	}
+}

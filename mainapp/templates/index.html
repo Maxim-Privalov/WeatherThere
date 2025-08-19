@@ -1,0 +1,97 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en" class="h-100">
+	<head>
+		{% include 'layouts/head.html' %}
+		<title>WeatherThere.ru</title>
+	</head>
+	<body class="h-100 d-flex flex-column">
+		<div class="window-image"></div>
+		{% include 'layouts/header.html' %}
+		<main class="flex-shrink-0 main-container">
+			<section class="app-container">
+				<div id="app">
+
+					<section v-if="is_load === null" class="notice-block my-3">
+						<h3 class="p-3 notice">Выберите регион чтобы посмотреть погоду</h3>
+					</section>
+
+					<section v-else-if="is_load === undefined" class="loading-block">
+						<div class="animation-block">
+							<div v-if="animation">
+								<div class="core-of-sun"></div>
+								<div class="rays" id="ray_1"></div>
+								<div class="rays" id="ray_2"></div>
+								<div class="rays" id="ray_3"></div>
+								<div class="rays" id="ray_4"></div>
+								<div class="rays" id="ray_5"></div>
+								<div class="rays" id="ray_6"></div>
+								<div class="rays" id="ray_7"></div>
+								<div class="rays" id="ray_8"></div>
+							</div>
+						</div>
+						<h3 class="p-2 notice__loading">Загрузка...</h3>
+					</section>
+
+					<section class="weather-container" v-else>
+						<h2 align="center" class="my-4">[[ city ]]</h2>
+						<div v-for="n in days.length - 1" class="day-block" aling="center">
+							<div class="d-block weather-date">[[ dates[n - 1] ]]</div>
+								<section class="d-flex justify-content-center">
+									<div class="block-container">
+
+										<div class="p-2 weather-block__info">
+
+											<div class="weather-item">
+												<p class="element">Время</p>
+											</div>
+											<div class="weather-item">
+												<p class="element">Погода</p>
+											</div>
+											<div class="weather-item">
+												<p class="element">Температура воздуха</p>
+											</div>
+											<div class="weather-item">
+												<p class="element">Ощущается как</p>
+											</div>
+											<div class="weather-item">
+												<p class="element">Скорость ветра</p>
+											</div>
+											<div class="weather-item">
+												<p class="element">Давление</p>
+											</div>
+										</div>
+
+									<div v-for="hour in days[n]" class="p-2 weather-block">
+										<div v-for="weather in hour">
+
+											<div class="weather-item">
+												<p class="element__hour">[[ weather["hour"] ]]</p>
+											</div>
+											<div class="weather-item">
+												<p class="element">[[ weather["condition"] ]]</p>
+											</div>
+											<div class="weather-item">
+												<p class="element">[[ weather["temp"] ]]С</p>
+											</div>
+											<div class="weather-item">
+												<p class="element">[[ weather["feels_like"] ]]С</p>
+											</div>
+											<div class="weather-item">
+												<p class="element">[[ weather["wind_speed"] ]]м/с</p>
+											</div>
+											<div class="weather-item">
+												<p class="element">[[ weather["pressure"] ]]</p>
+											</div>
+										</div>
+									</div>
+								</section>
+							</div>
+						</div>
+					</section>
+				</div>
+			</section>
+		</main>
+		{% include 'layouts/footer.html' %}
+	</body>
+</html>

@@ -1,0 +1,7 @@
+{
+"version": 3,
+"mappings": "AAAA,CAAE;EACD,OAAO,EAAE,CAAC;EACV,MAAM,EAAE,CAAC;;ACFV,YAAa;EACZ,YAAY,EAAE,GAAG;EACjB,aAAa,EAAE,GAAG",
+"sources": ["_reset.scss","_template.scss"],
+"names": [],
+"file": "register.css"
+}
